@@ -1,0 +1,4 @@
+body {
+  font-family: trauma-serif;
+  margin: 2rem;
+}
